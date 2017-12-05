@@ -1,6 +1,6 @@
 **Bonjour à tous,**
 
-**Voici quelques règles pour que tout se passent bien dans ce Github : **
+## Voici quelques règles pour que tout se passent bien dans ce Github : 
 
 1/ Le besoin AMOA est dans le premier ticket : si enrichissement avant développement alors il faut enrichir l'US dans le premier encart
 
