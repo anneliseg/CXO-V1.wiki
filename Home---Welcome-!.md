@@ -8,4 +8,4 @@
 
 3/ Les US ne sont pas des tickets de recette : merci de marquer avec les labels Redmine / Validé 
 
-![](http://nsa39.casimages.com/img/2017/12/05/mini_171205060515682184.png)!
+![](<a target="_blank" href="http://www.hostingpics.net" title="Hebergeur d'image"><img src="https://img15.hostingpics.net/pics/495811Capturede769cran20171205a768180037.png" border="0" alt="Hebergeur d'image" /></a>)
